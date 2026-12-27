@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdull6771.github.io/portfolio-3d/sitemap.xml
